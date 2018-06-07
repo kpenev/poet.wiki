@@ -1,0 +1,5 @@
+Welcome to the poet wiki!
+
+Potentially useful articles:
+
+`Isochrone ages for ~3 million stars with Gaia <http://adsabs.harvard.edu/cgi-bin/bib_query?arXiv:1806.02324>`_
